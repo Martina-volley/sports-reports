@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>卡達週日：Russell 排位 1:21.695，暫定起跑也是第一</title>
+  <meta name="description" content="2026 年 11 月 29 日 F1 卡達週日。Russell 排位 1:21.695，Antonelli 差 0.128 秒。暫定起跑第一也是 Russell。Camara 罰退 3 格。正賽週一 00:00，本稿沒有完賽名次。" />
+  <meta name="theme-color" content="#111827" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <style>
+    :root {
+      --bg: #f4efe8;
+      --paper: rgba(255, 251, 246, 0.94);
+      --ink: #172033;
+      --muted: #5f6b7a;
+      --line: rgba(23, 32, 51, 0.12);
+      --night: #111827;
+      --orange: #c2410c;
+      --amber: #b88a44;
+      --sea: #0f766e;
+      --shadow: 0 22px 56px rgba(17, 24, 39, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: "Noto Serif TC", "PingFang TC", "Microsoft JhengHei", serif;
+      line-height: 1.8;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(194, 65, 12, 0.13), transparent 22%),
+        radial-gradient(circle at 88% 0%, rgba(15, 118, 110, 0.14), transparent 26%),
+        linear-gradient(180deg, #fbf7f2 0%, #eee4d7 100%);
+    }
+    a { color: #0f4c81; }
+    .hero {
+      padding: 60px 24px 54px;
+      color: #fff;
+      background:
+        radial-gradient(circle at top right, rgba(255,255,255,0.10), transparent 24%),
+        linear-gradient(135deg, rgba(17,24,39,0.98), rgba(15,118,110,0.84) 44%, rgba(194,65,12,0.88) 100%);
+    }
+    .hero::after {
+      content: "";
+      display: block;
+      width: min(1120px, calc(100% - 40px));
+      height: 1px;
+      margin: 28px auto 0;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.34), transparent);
+    }
+    .hero-inner, .wrap {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+    .eyebrow {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.2);
+      background: rgba(255,255,255,0.08);
+      font: 700 12px/1.1 "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 18px 0 12px;
+      max-width: 12ch;
+      font-size: clamp(38px, 6vw, 68px);
+      line-height: 1.04;
+    }
+    .hero p {
+      max-width: 820px;
+      margin: 0 0 20px;
+      font-size: 18px;
+      color: rgba(255,255,255,0.92);
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .meta span {
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.16);
+      background: rgba(255,255,255,0.08);
+      font: 500 13px/1.2 "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    }
+    main { padding: 34px 0 56px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .card {
+      grid-column: span 12;
+      padding: 24px;
+      border-radius: 26px;
+      border: 1px solid var(--line);
+      background: var(--paper);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(8px);
+    }
+    .half { grid-column: span 6; }
+    .third { grid-column: span 4; }
+    .kicker {
+      margin-bottom: 10px;
+      color: var(--orange);
+      font: 700 12px/1.1 "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+    h2, h3 {
+      margin: 0 0 12px;
+      line-height: 1.2;
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    }
+    h2 { font-size: 28px; }
+    h3 { font-size: 19px; }
+    .lede {
+      columns: 2;
+      column-gap: 28px;
+      font-size: 17px;
+    }
+    .lede p:first-child { margin-top: 0; }
+    .status {
+      margin-top: 16px;
+      padding: 16px 18px;
+      border-left: 4px solid var(--amber);
+      background: rgba(184, 138, 68, 0.12);
+      font-size: 14px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    th, td {
+      padding: 12px 10px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      color: var(--muted);
+      font: 700 12px/1.2 "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .stack {
+      display: grid;
+      gap: 14px;
+    }
+    .item {
+      padding: 18px;
+      border-radius: 18px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.74);
+    }
+    .item strong {
+      display: inline-block;
+      margin-bottom: 6px;
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    }
+    .hot {
+      background: linear-gradient(180deg, rgba(251,191,36,0.12), rgba(255,255,255,0.9));
+    }
+    .mini-note {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    ol, ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    li + li { margin-top: 8px; }
+    .sources li {
+      margin-bottom: 8px;
+      word-break: break-word;
+    }
+    footer {
+      padding: 0 24px 42px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 920px) {
+      .half, .third { grid-column: span 12; }
+      .lede { columns: 1; }
+    }
+    @media (max-width: 640px) {
+      .hero { padding-top: 42px; }
+      .hero-inner, .wrap { width: min(100% - 28px, 1120px); }
+    }
+  </style>
+</head>
+<body>
+  <nav style="position: sticky; top: 0; z-index: 999; display: flex; justify-content: space-between; align-items: center; padding: 12px 24px; background: rgba(23, 32, 51, 0.96); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255, 255, 255, 0.08); box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);">
+    <span style="font: 500 14px/1.2 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; color: rgba(255, 255, 255, 0.5); letter-spacing: 0.02em;">The Sports Report</span>
+    <a href="../../index.html" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 8px; background: rgba(255, 255, 255, 0.08); color: #fff; font: 500 14px/1.2 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; text-decoration: none; transition: background 0.2s;">← 報導首頁</a>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">F1 2026 Round 22 | Sunday Dispatch</div>
+      <h1>Russell 的 1:21.695</h1>
+      <p>台灣時間 11 月 29 日週日凌晨，Lusail International Circuit 的排位已經結束。George Russell 的 Q3 是 1:21.695，平均 238.795 km/h，記在當地週六 21:53:03。Kimi Antonelli 差 0.128 秒，1:21.823。Document 39 的暫定起跑第一也是 Russell，Antonelli 第二。正賽是週一 00:00。完賽名次本稿不寫。</p>
+      <div class="meta">
+        <span>日期｜2026-11-29</span>
+        <span>賽事｜Formula 1 Qatar Airways Qatar Grand Prix 2026</span>
+        <span>kind = sun</span>
+        <span>地點｜Lusail International Circuit, Lusail</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <div class="kicker">Verified Status</div>
+      <div class="lede">
+        <p>R22 卡達是 11 月 27 日到 29 日，不是衝刺賽。週五、週六稿都已上架。FP3 是台灣時間週六 22:30–23:30，分類在 Document 28，當地 18:50，台灣時間週六 23:50。排位是當地週六 21:00–22:00，台灣時間今天 02:00–03:00。最終分類是 Document 38，當地 23:30，台灣時間今天 04:30。暫定起跑格是 Document 39，23:35。兩份都已經發出。</p>
+        <p>正賽是台灣時間 11 月 30 日週一 00:00，卡達週日 19:00，57 圈或 120 分鐘。這一節還沒跑。Formula1.com 正賽成績頁沒有結果。FIA 決策清單最新一份是 Document 39，沒有完賽分類。完賽名次留到週一。</p>
+      </div>
+      <div class="status">資料邊界：排位名次、各節時間、圈數、百分比與平均時速用 Document 38。起跑格用 Document 39，不自行重算 22 格。兩份都對過 Formula1.com 的排位頁與起跑格頁。FP3 用 Document 28，對過 Formula1.com 練習三頁。過程用 FIA 與 Formula1.com 的排位報導；報導裡沒有進分類的句子會註明。Camara 的 3 格用 Document 36。Perez 的 5 格沿用拉斯維加斯 Document 61，現在印在起跑格上。排位刪圈用 Document 34。安全車線的 1:41.0 用 Document 35，結論是不再處分。FP3 刪圈用 Document 29。積分用發稿時的 Formula1.com 車手榜、車隊榜，與週六稿相同。單圈紀錄用 Formula1.com 賽道頁。換算仍是當地時間加 5 小時。截至台灣時間 11 月 29 日上午、正賽週一 00:00 之前。</div>
+    </section>
+
+    <section class="grid">
+      <article class="card half">
+        <div class="kicker">Qualifying</div>
+        <h2>排位前十：Russell 領先 0.128 秒</h2>
+        <table>
+          <thead>
+            <tr><th>名次</th><th>車手</th><th>車隊</th><th>Q3</th><th>圈數</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>George Russell</td><td>Mercedes</td><td>1:21.695</td><td>12</td></tr>
+            <tr><td>2</td><td>Kimi Antonelli</td><td>Mercedes</td><td>+0.128</td><td>15</td></tr>
+            <tr><td>3</td><td>Lando Norris</td><td>McLaren</td><td>+0.480</td><td>15</td></tr>
+            <tr><td>4</td><td>Oscar Piastri</td><td>McLaren</td><td>+0.550</td><td>15</td></tr>
+            <tr><td>5</td><td>Isack Hadjar</td><td>Red Bull</td><td>+0.596</td><td>12</td></tr>
+            <tr><td>6</td><td>Max Verstappen</td><td>Red Bull</td><td>+0.637</td><td>12</td></tr>
+            <tr><td>7</td><td>Charles Leclerc</td><td>Ferrari</td><td>+1.260</td><td>18</td></tr>
+            <tr><td>8</td><td>Arvid Lindblad</td><td>Racing Bulls</td><td>+1.337</td><td>15</td></tr>
+            <tr><td>9</td><td>Lewis Hamilton</td><td>Ferrari</td><td>+1.413</td><td>18</td></tr>
+            <tr><td>10</td><td>Liam Lawson</td><td>Racing Bulls</td><td>+1.439</td><td>15</td></tr>
+          </tbody>
+        </table>
+        <div class="mini-note">前十是 Q3，Document 38。Russell 的 1:21.695 記在 21:53:03，238.795 km/h。同一份分類把這圈同時標成 pole position lap 與全節最快圈。Antonelli 是 1:21.823，22:00:07。Norris 1:22.175（22:00:37），Piastri 1:22.245（22:00:22），兩人差 0.070 秒。Hadjar 1:22.291（22:00:52），Verstappen 1:22.332（22:00:43），差 0.041 秒。圈數是 Q1、Q2、Q3 相加，與 Formula1.com 成績頁的總圈數一致。這張表還沒套罰格。Lindblad 與 Lawson 的 Q3 各 3 圈，其餘前十是 6 圈。賽道頁的最快圈仍是 Lando Norris 2024 年的 1:22.384。1:21.695 比它快 0.689 秒。頁面沒有把這圈改寫成新紀錄。排位圈和那圈的條件不同，這只是對照。</div>
+      </article>
+
+      <article class="card half">
+        <div class="kicker">Outside Q3</div>
+        <h2>第十一名以後</h2>
+        <table>
+          <thead>
+            <tr><th>名次</th><th>車手</th><th>車隊</th><th>成績</th><th>所屬節</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>11</td><td>Oliver Bearman</td><td>Haas</td><td>1:23.367</td><td>Q2</td></tr>
+            <tr><td>12</td><td>Pierre Gasly</td><td>Alpine</td><td>1:23.568</td><td>Q2</td></tr>
+            <tr><td>13</td><td>Gabriel Bortoleto</td><td>Audi</td><td>1:23.654</td><td>Q2</td></tr>
+            <tr><td>14</td><td>Franco Colapinto</td><td>Alpine</td><td>1:23.659</td><td>Q2</td></tr>
+            <tr><td>15</td><td>Rafael Camara</td><td>Haas</td><td>1:23.863</td><td>Q2</td></tr>
+            <tr><td>16</td><td>Nico Hulkenberg</td><td>Audi</td><td>1:23.899</td><td>Q2</td></tr>
+            <tr><td>17</td><td>Carlos Sainz</td><td>Williams</td><td>1:24.370</td><td>只有 Q1</td></tr>
+            <tr><td>18</td><td>Alexander Albon</td><td>Williams</td><td>1:24.552</td><td>Q1</td></tr>
+            <tr><td>19</td><td>Fernando Alonso</td><td>Aston Martin</td><td>1:24.710</td><td>Q1</td></tr>
+            <tr><td>20</td><td>Lance Stroll</td><td>Aston Martin</td><td>1:25.250</td><td>Q1</td></tr>
+            <tr><td>21</td><td>Valtteri Bottas</td><td>Cadillac</td><td>1:25.363</td><td>Q1</td></tr>
+            <tr><td>22</td><td>Sergio Perez</td><td>Cadillac</td><td>1:25.799</td><td>Q1</td></tr>
+          </tbody>
+        </table>
+        <div class="mini-note">第十一到第十六是 Q2。過關線是 Lawson 的 Q2 1:23.127，21:40:14。Bearman 的 1:23.367 在 21:40:01，慢 0.240 秒。Bortoleto 與 Colapinto 差 0.005 秒。Hulkenberg 的 Q2 1:23.899 比自己的 Q1 1:23.867 慢 0.032 秒，名次仍以 Q2 計。第十七到第二十二只有 Q1。Q1 第十六快是 Colapinto 的 1:24.274。Sainz 1:24.370，慢 0.096 秒，沒有 Q2。百分比欄以 Russell 的 Q1 1:22.557 為 100。Perez 是 103.926，22 人都有時間，分類沒有空白名次。這張表還沒套罰格。</div>
+      </article>
+
+      <article class="card">
+        <div class="kicker">Starting Grid</div>
+        <h2>Document 39：暫定 22 格</h2>
+        <table>
+          <thead>
+            <tr><th>起跑</th><th>車號</th><th>車手</th><th>車隊</th><th>排位成績</th><th>罰格</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>63</td><td>George Russell</td><td>Mercedes</td><td>1:21.695</td><td>—</td></tr>
+            <tr><td>2</td><td>12</td><td>Kimi Antonelli</td><td>Mercedes</td><td>1:21.823</td><td>—</td></tr>
+            <tr><td>3</td><td>1</td><td>Lando Norris</td><td>McLaren</td><td>1:22.175</td><td>—</td></tr>
+            <tr><td>4</td><td>81</td><td>Oscar Piastri</td><td>McLaren</td><td>1:22.245</td><td>—</td></tr>
+            <tr><td>5</td><td>6</td><td>Isack Hadjar</td><td>Red Bull</td><td>1:22.291</td><td>—</td></tr>
+            <tr><td>6</td><td>3</td><td>Max Verstappen</td><td>Red Bull</td><td>1:22.332</td><td>—</td></tr>
+            <tr><td>7</td><td>16</td><td>Charles Leclerc</td><td>Ferrari</td><td>1:22.955</td><td>—</td></tr>
+            <tr><td>8</td><td>41</td><td>Arvid Lindblad</td><td>Racing Bulls</td><td>1:23.032</td><td>—</td></tr>
+            <tr><td>9</td><td>44</td><td>Lewis Hamilton</td><td>Ferrari</td><td>1:23.108</td><td>—</td></tr>
+            <tr><td>10</td><td>30</td><td>Liam Lawson</td><td>Racing Bulls</td><td>1:23.134</td><td>—</td></tr>
+            <tr><td>11</td><td>87</td><td>Oliver Bearman</td><td>Haas</td><td>1:23.367</td><td>—</td></tr>
+            <tr><td>12</td><td>10</td><td>Pierre Gasly</td><td>Alpine</td><td>1:23.568</td><td>—</td></tr>
+            <tr><td>13</td><td>5</td><td>Gabriel Bortoleto</td><td>Audi</td><td>1:23.654</td><td>—</td></tr>
+            <tr><td>14</td><td>43</td><td>Franco Colapinto</td><td>Alpine</td><td>1:23.659</td><td>—</td></tr>
+            <tr><td>15</td><td>27</td><td>Nico Hulkenberg</td><td>Audi</td><td>1:23.899</td><td>—</td></tr>
+            <tr><td>16</td><td>55</td><td>Carlos Sainz</td><td>Williams</td><td>1:24.370</td><td>—</td></tr>
+            <tr><td>17</td><td>23</td><td>Alexander Albon</td><td>Williams</td><td>1:24.552</td><td>—</td></tr>
+            <tr><td>18</td><td>51</td><td>Rafael Camara</td><td>Haas</td><td>1:23.863</td><td>3 格</td></tr>
+            <tr><td>19</td><td>14</td><td>Fernando Alonso</td><td>Aston Martin</td><td>1:24.710</td><td>—</td></tr>
+            <tr><td>20</td><td>18</td><td>Lance Stroll</td><td>Aston Martin</td><td>1:25.250</td><td>—</td></tr>
+            <tr><td>21</td><td>77</td><td>Valtteri Bottas</td><td>Cadillac</td><td>1:25.363</td><td>—</td></tr>
+            <tr><td>22</td><td>11</td><td>Sergio Perez</td><td>Cadillac</td><td>1:25.799</td><td>5 格</td></tr>
+          </tbody>
+        </table>
+        <div class="mini-note">Document 39，2026-11-28 23:35，標題是 Provisional Starting Grid。成績欄是這份起跑格印出的時間。星號在 51、11 號。前十四格與排位名次相同。Camara 從排位第十五放到第十八。Hulkenberg、Sainz、Albon 各前移一格。Alonso、Stroll、Bottas 仍是第十九到第二十一。Perez 排位第二十二，起跑也是第二十二。Formula1.com 起跑格頁的 22 人順序與時間相同，並註明 Perez 因上一站碰撞罰 5 格、Camara 因排位阻礙罰 3 格。Lawson 這一欄印的是 Q3 1:23.134。他的 Q2 1:23.127 快 0.007 秒，沒有印上這張表。若之後有新的起跑格，以新檔為準。</div>
+      </article>
+
+      <article class="card half hot">
+        <div class="kicker">Sunday Read</div>
+        <h2>排位結束後能確定的三件事</h2>
+        <div class="stack">
+          <div class="item">
+            <strong>1. 排位最快和發車第一是同一人</strong>
+            <div>Document 38 的最快圈是 Russell，1:21.695。Document 39 的第一位也是 Russell。Antonelli 排位第二、起跑第二。前十沒有人被罰退。這和拉斯維加斯不同。那一站排位最快的人沒有從第一位發車。</div>
+          </div>
+          <div class="item">
+            <strong>2. Q3 是五個車隊，Ferrari 兩台都在</strong>
+            <div>Mercedes、McLaren、Red Bull、Ferrari、Racing Bulls。Lindblad 第八，插在 Leclerc 與 Hamilton 中間，比 Hamilton 快 0.076 秒。Haas、Alpine、Audi 停在 Q2。Williams、Aston Martin、Cadillac 沒有人進 Q2。Hadjar 第五，Verstappen 第六。</div>
+          </div>
+          <div class="item">
+            <strong>3. 積分沒有動</strong>
+            <div>正賽還沒跑。車手榜仍是 Antonelli 402，冠軍已定。Verstappen 304，Hamilton 267，差 37 分。Russell 與 Norris 都是 264。車隊榜 Mercedes 666、Ferrari 517，差 149。Red Bull 440、McLaren 431，差 9。排位與起跑格都不計分。</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card half">
+        <div class="kicker">Penalties</div>
+        <h2>兩張罰格都進了起跑表</h2>
+        <ul>
+          <li><strong>Rafael Camara（51，Haas）：</strong>Document 36，當地 22:58。排位 21:32，第 16 彎，51 號在進站圈佔在賽車線上，不必要地阻礙 5 號。違反 B4.1.1。罰退 3 格，用在他參加的下一場正賽。排位第十五，起跑第十八。裁決寫 Bortoleto 進第 16 彎時車尾失去抓地，出彎後速度較慢。標準罰則。</li>
+          <li><strong>Sergio Perez（11，Cadillac）：</strong>拉斯維加斯 Document 61，罰退 5 格。起因是與 Camara 碰撞。Document 39 把這張罰單印在卡達的暫定起跑格上。人仍在第二十二。</li>
+        </ul>
+        <div class="mini-note">Document 31、32 是召集，當地 21:47，22:30 到賽會說明。聽的是 Camara、Bortoleto 與兩支車隊。最終分類 Document 38 在 23:30 發出，Camara 仍是排位第十五。罰格改的是起跑格，不是排位名次。暫定分類 Document 33 在 22:15 發出，22 人的各節時間與 Document 38 相同。Bortoleto 的 Q2 成績記在 21:40:20，晚於 21:32。那圈沒有出現在排位刪圈名單。</div>
+      </article>
+
+      <article class="card half">
+        <div class="kicker">Session Notes</div>
+        <h2>成績表外面的幾筆</h2>
+        <ul>
+          <li><strong>Q1：</strong>時刻表是當地 21:00 開跑。FIA 與 Formula1.com 都寫，Bottas 先出維修區，車上是軟胎。Mercedes、McLaren 開局留在車庫。Russell 的分類成績 1:22.557 記在 21:07:58。Antonelli 1:22.708 在 21:07:42，早 16 秒，慢 0.151 秒。Verstappen 的 Q1 是 1:22.833，21:05:57。Hadjar 是 1:22.858，21:06:06。比 Russell 慢 0.276 秒、0.301 秒。兩篇報導寫大約 0.3 秒。淘汰的是 Sainz、Albon、Alonso、Stroll、Bottas、Perez。</li>
+          <li><strong>Q2：</strong>Russell 的分類是 1:22.079，21:31:26，這一節 3 圈。Hadjar 1:22.344，差 0.265 秒，插在兩台 Mercedes 中間。Antonelli 1:22.373，21:31:19，差 0.294 秒，這一節 6 圈。Russell、Hadjar、Verstappen、Norris、Piastri 的 Q2 都是 3 圈。FIA 寫前五名沒有再出第二趟，Antonelli 是前六裡唯一再跑的人，用的是舊胎。Formula1.com 點名留在維修區的是 Russell、Hadjar、Verstappen、Norris、Piastri。舊胎這句只在 FIA 新聞稿。</li>
+          <li><strong>Q3：</strong>Russell 的 1:21.695 在 21:53:03。其餘九人的 Q3 成績時刻在 22:00:07 到 22:01:12。兩篇報導都寫，1:21.695 是第一趟，最後一趟沒有再加快。FIA 寫第一趟曾領先 Antonelli 0.175 秒。最後分類差距是 0.128 秒。0.175 不在分類文件上。Formula1.com 寫他問車隊為什麼先把他放出去。FIA 只寫他質疑發車順序，沒有引那句話。兩篇都寫最後一趟第一段最快，整圈沒有超過 1:21.695。Lindblad 1:23.032 在 22:01:06，Hamilton 1:23.108 在 22:01:00。Hamilton 的 Q3 只比自己的 Q2 1:23.118 快 0.010 秒。</li>
+        </ul>
+      </article>
+
+      <article class="card half">
+        <div class="kicker">Deleted Laps</div>
+        <h2>成績圈不在刪除名單</h2>
+        <p>Document 34 刪了排位出界的 3 筆，彎位在第 4 彎與第 16 彎。Albon 21:09:52、第 4 彎、1:27.224。Sainz 21:10:37、第 16 彎、1:24.913，以及下一圈進站。Albon 的成績是 21:18:42 的 1:24.552。Sainz 的成績是 21:18:33 的 1:24.370。都比被刪的那圈快，時間也不同。</p>
+        <p>Document 35 另查 2 趟超過安全車線之間 1:41.0 的上限：Gasly 21:10:44、Colapinto 21:10:53，都在 Q1 第 4 圈。裁決是不再處分。賽會寫，他們在賽道大部分地方仍維持能進到 1:41.0 以內的速度，慢下來是為了把賽道讓出來。兩人的 Q1 成績在 21:17:37 與 21:17:43，晚於這兩筆。</p>
+        <div class="mini-note">Document 38 各節成績的時間欄，沒有一筆與 Document 34 的同一車號、同一時間重疊。Russell 的 21:53:03 不在刪除名單。上限 1:41.0 寫在 Document 35，並指向 Document 14 第 1 項。本稿沒有另開那份競賽說明。</div>
+      </article>
+
+      <article class="card">
+        <div class="kicker">Practice Three</div>
+        <h2>FP3 已分類：Antonelli 1:22.400</h2>
+        <p>週六稿停在 FP3 還沒開跑。這一節後來跑完了。Document 28，當地 18:50，台灣時間週六 23:50。Antonelli 1:22.400，14 圈，236.752 km/h，單圈時刻 18:15:49。Russell 差 0.249 秒。Verstappen 差 0.510 秒。排位之後，最快的人換成 Russell。1:21.695 比這圈 1:22.400 快 0.705 秒。</p>
+        <table>
+          <thead>
+            <tr><th>名次</th><th>車手</th><th>車隊</th><th>成績</th><th>圈數</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>Kimi Antonelli</td><td>Mercedes</td><td>1:22.400</td><td>14</td></tr>
+            <tr><td>2</td><td>George Russell</td><td>Mercedes</td><td>+0.249</td><td>16</td></tr>
+            <tr><td>3</td><td>Max Verstappen</td><td>Red Bull</td><td>+0.510</td><td>14</td></tr>
+            <tr><td>4</td><td>Isack Hadjar</td><td>Red Bull</td><td>+0.687</td><td>15</td></tr>
+            <tr><td>5</td><td>Charles Leclerc</td><td>Ferrari</td><td>+0.808</td><td>22</td></tr>
+            <tr><td>6</td><td>Lando Norris</td><td>McLaren</td><td>+0.868</td><td>14</td></tr>
+            <tr><td>7</td><td>Oscar Piastri</td><td>McLaren</td><td>+0.889</td><td>16</td></tr>
+            <tr><td>8</td><td>Arvid Lindblad</td><td>Racing Bulls</td><td>+1.251</td><td>23</td></tr>
+            <tr><td>9</td><td>Lewis Hamilton</td><td>Ferrari</td><td>+1.376</td><td>20</td></tr>
+            <tr><td>10</td><td>Liam Lawson</td><td>Racing Bulls</td><td>+1.659</td><td>22</td></tr>
+          </tbody>
+        </table>
+        <div class="mini-note">Formula1.com 練習三頁的名次、差距、圈數與 Document 28 相同。第十一到第二十二：Nico Hulkenberg +1.797（14 圈）、Gabriel Bortoleto +1.831（14）、Oliver Bearman +1.943（18）、Pierre Gasly +1.981（26）、Rafael Camara +2.230（17）、Franco Colapinto +2.238（22）、Fernando Alonso +2.696（17）、Carlos Sainz +2.777（20）、Alexander Albon +2.921（15）、Lance Stroll +3.365（19）、Valtteri Bottas +3.857（20）、Sergio Perez +4.506（17）。Gasly 26 圈，是這一節最多的人。Perez 的成績圈在 17:55:01，Bortoleto 在 17:56:21，都在開跑後不久。22 人都有時間。Document 29 刪了 10 筆，彎位在第 1、2、4、5、14、15 彎。22 個成績時刻都不在這份名單。Bortoleto 被刪的 18:18:18、第 15 彎、1:23.580，比他的成績 1:24.231 快 0.651 秒，也比第八名 Lindblad 的 1:23.651 快 0.071 秒。那圈不算。</div>
+      </article>
+
+      <article class="card third">
+        <div class="kicker">Title Math</div>
+        <h2>37 分還沒動</h2>
+        <p>正賽還沒跑。發稿時的官方榜仍是 Antonelli 402，車手冠軍已定。Verstappen 304，Hamilton 267，差 37。Russell 與 Norris 都是 264。Leclerc 250。</p>
+        <p>車隊榜 Mercedes 666、Ferrari 517，差 149。Red Bull 440，McLaren 431，差 9。排位不計分。</p>
+        <div class="mini-note">數字對過發稿時的 Formula1.com 車手榜、車隊榜，與<a href="./qatar-sat.html">週六稿</a>相同。單站最高 25 分、車隊 43 分，沿用週六稿，本稿不另算最快圈。37 大於 25，第二名這週超不了。149 大於 43，Ferrari 的第二名這週守得住。差 9 分，車隊第三名這週會動。現在還沒有新的完賽積分。</div>
+      </article>
+
+      <article class="card third">
+        <div class="kicker">Front Row</div>
+        <h2>排位與起跑同一排</h2>
+        <p>排位第一排：Russell、Antonelli，差 0.128 秒。排位第二排：Norris、Piastri，差 0.070 秒。</p>
+        <p>Document 39 的起跑第一排也是 Russell、Antonelli。第二排也是 Norris、Piastri。前十沒有罰格。Camara 在第十八。Perez 在第二十二。</p>
+      </article>
+
+      <article class="card third">
+        <div class="kicker">Race</div>
+        <h2>正賽還沒開始</h2>
+        <p>台灣時間 11 月 30 日週一 00:00 開跑，卡達週日 19:00。時刻表寫 57 圈或 120 分鐘。</p>
+        <p>誰完賽、誰拿分、第二名有沒有換人，都要等這 57 圈跑完。本稿在週日上午發出，寫不到。週一再補。</p>
+      </article>
+
+      <article class="card">
+        <div class="kicker">Schedule</div>
+        <h2>台灣時間對照</h2>
+        <table>
+          <thead>
+            <tr><th>台灣時間</th><th>卡達當地</th><th>Session</th><th>本稿狀態</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>11-27 週五 21:30–22:30</td><td>11-27 週五 16:30–17:30</td><td>FP1</td><td>已結束，見週六稿</td></tr>
+            <tr><td>11-28 週六 01:00–02:00</td><td>11-27 週五 20:00–21:00</td><td>FP2</td><td>已結束，見週六稿</td></tr>
+            <tr><td>11-28 週六 22:30–23:30</td><td>11-28 週六 17:30–18:30</td><td>FP3</td><td>已結束。Antonelli 1:22.400，分類 18:50 發出</td></tr>
+            <tr><td>11-29 週日 02:00–03:00</td><td>11-28 週六 21:00–22:00</td><td>Qualifying</td><td>已結束。最快圈 21:53:03。Russell 1:21.695</td></tr>
+            <tr><td>11-30 週一 00:00</td><td>11-29 週日 19:00</td><td>Race（57 圈或 120 分鐘）</td><td>尚未開始，無完賽名次</td></tr>
+          </tbody>
+        </table>
+        <div class="mini-note">換算基準與週五、週六稿相同：時刻表的當地時間加 5 小時。卡達比 UTC 快 3 小時。排位最快圈的 21:53:03 來自 Document 38，不是窗口的結束時間。正賽時間用 Formula1.com 全文時刻表。時程官方註明仍可能更動。本站賽程表的 11-29 週日，指的是官方正賽日。F2、車手遊行與國歌不是這份稿的成績項目。</div>
+      </article>
+
+      <article class="card">
+        <div class="kicker">Sources</div>
+        <h2>來源</h2>
+        <ol class="sources">
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_qualifying_classification.pdf" target="_blank" rel="noreferrer">FIA，Document 38，2026-11-28 23:30：最終排位分類（Russell 1:21.695，238.795 km/h；22 人有時間）</a></li>
+          <li><a href="https://www.formula1.com/en/results/2026/races/1301/qatar/qualifying" target="_blank" rel="noreferrer">Formula1.com：2026 Qatar Grand Prix Qualifying。名次、各節時間與總圈數與 Document 38 一致</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_provisional_starting_grid.pdf" target="_blank" rel="noreferrer">FIA，Document 39，2026-11-28 23:35：暫定起跑格（Russell 第一；罰格指向拉斯維加斯 Document 61 與卡達 Document 36）</a></li>
+          <li><a href="https://www.formula1.com/en/results/2026/races/1301/qatar/starting-grid" target="_blank" rel="noreferrer">Formula1.com：起跑格。22 人順序與時間同 Document 39，並註明 Perez、Camara 的罰格</a></li>
+          <li><a href="https://www.formula1.com/en/results/2026/races/1301/qatar/race-result" target="_blank" rel="noreferrer">Formula1.com：正賽成績頁。核對時沒有結果</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_provisional_qualifying_classification.pdf" target="_blank" rel="noreferrer">FIA，Document 33，22:15：暫定排位分類。22 人各節時間與 Document 38 相同</a></li>
+          <li><a href="https://www.fia.com/news/f1-russell-claims-pole-qatar-mercedes-lock-out-front-row" target="_blank" rel="noreferrer">FIA：排位新聞稿（第一趟 1:21.695、暫定領先 0.175 秒、舊胎、最後一趟沒有再加快）</a></li>
+          <li><a href="https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi" target="_blank" rel="noreferrer">Formula1.com：排位報導（21:00 軟胎、第一趟、發車順序那句、第一段最快）</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_car_51_-_unnecessarily_impeding_of_car_5.pdf" target="_blank" rel="noreferrer">FIA，Document 36，22:58：Camara 罰退 3 格。第 16 彎，21:32</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_summons_-_car_51_-_alleged_impeding_of_car_5.pdf" target="_blank" rel="noreferrer">FIA，Document 32：召集 Camara。21:47，22:30 說明</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_summons_-_car_5_-_alleged_impeding_by_car_51.pdf" target="_blank" rel="noreferrer">FIA，Document 31：召集 Bortoleto</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_qualifying_deleted_lap_times.pdf" target="_blank" rel="noreferrer">FIA，Document 34，22:25：排位出界刪圈，3 筆</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_decision_-_qualifying_sc2-sc1_times.pdf" target="_blank" rel="noreferrer">FIA，Document 35，22:30：安全車線超過 1:41.0，不再處分</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_free_practice_3_classification.pdf" target="_blank" rel="noreferrer">FIA，Document 28，18:50：FP3 成績分類（Antonelli 1:22.400，14 圈）</a></li>
+          <li><a href="https://www.formula1.com/en/results/2026/races/1301/qatar/practice/3" target="_blank" rel="noreferrer">Formula1.com：卡達 FP3。名次與 Document 28 一致</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_free_practice_3_deleted_lap_times.pdf" target="_blank" rel="noreferrer">FIA，Document 29，19:00：FP3 出界刪圈，10 筆。含 Bortoleto 1:23.580</a></li>
+          <li><a href="https://www.formula1.com/en/results/2026/drivers" target="_blank" rel="noreferrer">Formula1.com：2026 車手榜（Antonelli 402，Verstappen 304，Hamilton 267，Russell 264，Norris 264）</a></li>
+          <li><a href="https://www.formula1.com/en/results/2026/team" target="_blank" rel="noreferrer">Formula1.com：2026 車隊榜（Mercedes 666，Ferrari 517，Red Bull 440，McLaren 431）</a></li>
+          <li><a href="https://www.formula1.com/en/racing/2026/qatar" target="_blank" rel="noreferrer">Formula1.com：Qatar Grand Prix 2026。單圈紀錄 Norris 2024 年 1:22.384。賽道 5.419 公里，57 圈</a></li>
+          <li><a href="https://www.formula1.com/en/latest/article/formula-1-qatar-airways-qatar-grand-prix-2026.3XJyoYSnpJEcuZovstTdcG" target="_blank" rel="noreferrer">Formula1.com：2026 Qatar Grand Prix full timetable（排位當地週六 21:00，正賽週日 19:00，57 圈或 120 分鐘；卡達比 UTC 快 3 小時）</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_infringement_-_car_11_-_causing_a_collision_with_car_51.pdf" target="_blank" rel="noreferrer">FIA，拉斯維加斯 Document 61：Perez 下一場出賽的正賽罰退 5 格</a></li>
+          <li><a href="./qatar-sat.html">本站：卡達週六稿（FP1、FP2、積分）</a></li>
+          <li><a href="./qatar-fri.html">本站：卡達週五稿</a></li>
+        </ol>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    本文對應 2026-11-29 卡達週日快報。時間以台灣時間記載。含已結束的排位、Document 39 的暫定起跑格，以及週六晚間已分類的 FP3。正賽（週一 00:00）尚未開始，不含完賽名次。
+  </footer>
+</body>
+</html>
