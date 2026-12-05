@@ -1,5 +1,20 @@
 [
   {
+    "href": "f1/2026/abu-dhabi-sat.html",
+    "league": "f1",
+    "type": "sat",
+    "date": "2026-12-05",
+    "title": "阿布達比週六：Norris FP2 1:25.178，FP3 與排位尚無官方成績",
+    "kicker": "Saturday Dispatch",
+    "summary": "FP1 Verstappen 1:26.381，Leclerc 差 0.254 秒。FP2 Norris 1:25.178，Verstappen 差 0.141 秒。FP3 與排位還沒開跑。",
+    "secondary": "Norris 的 FP1 1:26.494 被刪，留下會是第二。Piastri 的 FP2 1:25.369 被刪，留下會是第三。Audi 維修區超速罰 600 歐元。正賽不在本稿。",
+    "seasonLabel": "F1 2026 Round 23",
+    "tagLabel": "週六焦點",
+    "accent": "linear-gradient(135deg, #111827 0%, #0f766e 46%, #c2410c 100%)",
+    "featured": false,
+    "latest": true
+  },
+  {
     "href": "f1/2026/abu-dhabi-fri.html",
     "league": "f1",
     "type": "daily",
@@ -12,7 +27,7 @@
     "tagLabel": "週五快報",
     "accent": "linear-gradient(135deg, #111827 0%, #0f766e 46%, #c2410c 100%)",
     "featured": false,
-    "latest": true
+    "latest": false
   },
   {
     "href": "f1/2026/abu-dhabi-preview.html",
